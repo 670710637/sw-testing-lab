@@ -1,0 +1,6 @@
+﻿rule,weight,distance,member,action
+R1,valid,valid,VIP,ลด15%
+R2,valid,valid,ปกติ,ลด5%
+R3,valid,valid,ไม่เป็นสมาชิก,ไม่ลด
+R4,invalid,any,any,invalid
+R5,valid,valid,any,valid
