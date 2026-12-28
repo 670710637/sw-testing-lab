@@ -1,0 +1,11 @@
+﻿Take Case,weight_kg,distance_km,member,expected_bath,technique
+TC01,ไม่กรอก,any,any,กรุณากรอกข้อมูลให้ครบ,EP
+TC02,29.0,25,VIP,ไม่รับจัดส่ง,EP
+TC03,0.9,25,ปกติ,47.5,Pairwise
+TC04,0.5,100,ไม่เป็นสมาชิก,100,Pairwise
+TC05,0.7,250,ปกติ,142.5,Pairwise
+TC06,0.6,550,VIP,212.5,Pairwise
+TC07,5.0,501,ปกติ,285,EP
+TC08,5.5,220,ไม่เป็นสมาชิก,300,EP
+TC09,20.0,150,VIP,340,EP
+TC10,0.05,29,VIP,ไม่รับจัดส่ง,EP
